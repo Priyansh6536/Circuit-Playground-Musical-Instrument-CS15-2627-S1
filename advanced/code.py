@@ -13,6 +13,7 @@ recording = []
 previous_button_a = False
 previous_button_b = False
 
+
 while True:
 
     if playing_on:
