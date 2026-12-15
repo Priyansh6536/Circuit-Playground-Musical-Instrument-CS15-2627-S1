@@ -6,7 +6,7 @@ import time
 recording_on = False
 playing_on = False
 user_playing = False
-cpx.pixels.brightness = 0.1
+neopixel_brightness = 0.1
 last_note = ""
 previous_note = ""
 recording = []
